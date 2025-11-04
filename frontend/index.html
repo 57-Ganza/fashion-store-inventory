@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store Inventory | Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Fashion Store Inventory</h1>
+            
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3 id="totalProducts">0</h3>
+                <p>Total Products</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalValue">$0.00</h3>
+                <p>Inventory Value</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="lowStock">0</h3>
+                <p>Low Stock</p>
+            </div>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard">
+            <!-- Add Product Form -->
+            <div class="form-section">
+                <h2>Add Product</h2>
+                <form id="productForm">
+                    <div class="form-group">
+                        <label for="name">Product Name</label>
+                        <input type="text" id="name" placeholder="Enter product name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <input type="text" id="category" placeholder="e.g., Shirts, Pants" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Price ($)</label>
+                        <input type="number" id="price" placeholder="0.00" step="0.01" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" placeholder="0" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="size">Size</label>
+                        <input type="text" id="size" placeholder="e.g., S, M, L" required>
+                    </div>
+                    <button type="submit">Add Product</button>
+                </form>
+            </div>
+
+            <!-- Products Section -->
+            <div class="products-section">
+                <div class="products-header">
+                    <h2>Inventory</h2>
+                    <input type="text" class="search-box" placeholder="Search products...">
+                </div>
+                <div id="productsList">
+                    <!-- Products will be loaded here as a table -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

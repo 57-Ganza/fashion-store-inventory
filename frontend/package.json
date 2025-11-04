@@ -1,0 +1,19 @@
+{
+  "name": "fashion-store-inventory",
+  "version": "1.0.0",
+  "description": "A modern fashion store inventory management system",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["inventory", "fashion", "crud", "web-app"],
+  "author": "Ganza Lucio Gianni",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3"
+  }
+}
